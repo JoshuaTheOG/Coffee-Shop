@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>The Cat Beans Coffee Shop | Company Profile</title>
+	<link rel="stylesheet" type="text/css" href="Styles/Unit6_Style.css" />
+</head>
+<body>
+	<!-- Original Header -->
+	<div class="HeaderRow">
+		<div class="HeaderColumnLeft"></div>
+		<div class="HeaderColumnRight">
+			<h1 class="HeaderTitle">𝕿𝖍𝖊 𝕮𝖆𝖙 𝕭𝖊𝖆𝖓𝖘 𝕮𝖔𝖋𝖋𝖊𝖊 𝕾𝖍𝖔𝖕</h1>
+			<p class="HeaderText">𝓐𝓵𝓵 𝓽𝓮𝔁𝓽 𝓬𝓸𝓹𝔂𝓻𝓲𝓰𝓱𝓽 (𝓬) 𝓣𝓱𝓮 𝓒𝓪𝓽 𝓑𝓮𝓪𝓷𝓼 2026</p>
+		</div>
+	</div>
+	<!-- Original Topnav -->
+	<div class="topnav">
+		<a href="index.html">ℍ𝕠𝕞𝕖</a>
+		<a href="CompanyProfile.html">ℂ𝕠𝕞𝕡𝕒𝕟𝕪 ℙ𝕣𝕠𝕗𝕚𝕝𝕖</a>
+		<a href="Employees.html">𝔼𝕞𝕡𝕝𝕠𝕪𝕖𝕖𝕤</a>
+		<a href="CurrentVacancies.html">ℂ𝕦𝕣𝕣𝕖𝕟𝕥 𝕍𝕒𝕔𝕒𝕟𝕔𝕚𝕖𝕤</a>
+		<a href="WorkForUs.html">𝕎𝕠𝕣𝕜 𝔽𝕠𝕣 𝕌𝕤!</a>
+		<a href="UsefulLinks.html">𝕌𝕤𝕖𝕗𝕦𝕝 𝕃𝕚𝕟𝕜𝕤</a>
+	</div>
+	<!-- Main Content -->
+	<main class="form-container">
+		<h2>Join Our Team</h2>
+		<p class="subtitle">Fill out the form below to apply for a role at The Cat Beans.</p>
+		<form id="applicationForm" class="stacked-form">
+			<label for="position">Applying For:</label>
+			<select id="position" required>
+				<option value="">Select a role...</option>
+				<option value="barista">Software Engineer</option>
+				<option value="assistant">Designer Producer</option>
+				<option value="supervisor">Security Team</option>
+			</select>
+			<label for="fullName">Full Name:</label>
+			<input type="text" id="fullName" required />
+			<label for="email">Email Address:</label>
+			<input type="email" id="email" required />
+			<label for="phone">Phone Number:</label>
+			<input type="tel" id="phone" required />
+			<label for="postcode">UK Postcode:</label>
+			<input type="text" id="postcode" required />
+			<label for="ukResident">Are you a UK Resident?</label>
+			<select id="ukResident" required>
+				<option value="">Select option...</option>
+				<option value="yes">Yes</option>
+				<option value="no">No</option>
+			</select>
+			<label for="about">About You:</label>
+			<textarea id="about" rows="3" required></textarea>
+			<button type="submit" class="btn-submit-full">Submit Application</button>
+		</form>
+		<p id="formFeedback" class="feedback-msg" hidden></p>
+	</main>
+	<script>
+		document.getElementById('applicationForm').onsubmit = function (e) {
+			e.preventDefault();
+			const feedback = document.getElementById('formFeedback');
+			feedback.textContent = `Thank you, ${document.getElementById('fullName').value}! Your application has been sent.`;
+			feedback.hidden = false;
+			this.reset();
+		};
+	</script>
+</body>
+</html>
