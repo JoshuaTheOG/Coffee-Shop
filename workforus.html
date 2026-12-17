@@ -1,0 +1,79 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>The Hot Beans Coding Coffee Shop | Work For Us</title>
+	<script src="Validation.js" defer></script>
+	<link rel="stylesheet" type="text/css" href="Styles/Unit6_Style.css" />
+</head>
+<body>
+	<!-- Add the header, menu and form below -->
+</body>
+</html>
+
+<!-- Original Header -->
+<div class="HeaderRow">
+	<div class="HeaderColumnLeft"></div>
+	<div class="HeaderColumnRight">
+		<h1 class="HeaderTitle">𝕿𝖍𝖊 𝕳𝖔𝖙 𝖇𝖊𝖆𝖓𝖘 𝖂𝖊𝖇</h1>
+		<p class="HeaderText">𝓐𝓵𝓵 𝓽𝓮𝔁𝓽 𝓬𝓸𝓹𝔂𝓻𝓲𝓰𝓱𝓽 (𝓬) 𝒯𝒽ℯ ℋℴ𝓉 𝒷ℯ𝒶𝓃𝓈 𝒲ℯ𝒷 2026</p>
+	</div>
+</div>
+
+<!-- Original Topnav -->
+<div class="topnav">
+	<a href="index.html">ℍ𝕠𝕞𝕖</a>
+	<a href="companyprofile.html">ℂ𝕠𝕞𝕡𝕒𝕟𝕪 ℙ𝕣𝕠𝕗𝕚𝕝𝕖</a>
+	<a href="employees.html">𝔼𝕞𝕡𝕝𝕠𝕪𝕖𝕖𝕤</a>
+	<a href="currentvacancies.html">ℂ𝕦𝕣𝕣𝕖𝕟𝕥 𝕍𝕒𝕔𝕒𝕟𝕔𝕚𝕖𝕤</a>
+	<a href="workforus.html">𝕎𝕠𝕣𝕜 𝔽𝕠𝕣 𝕌𝕤!</a>
+	<a href="usefullinks.html">𝕌𝕤𝕖𝕗𝕦𝕝 𝕃𝕚𝕟𝕜𝕤</a>
+</div>
+<!-- Main Content -->
+<!-- Main Form using your existing .form-container & .stacked-form CSS -->
+<div class="form-container">
+	<h2>Work For The Hot Beans Company</h2>
+	<p class="subtitle">Please complete the following online application form. All fields marked with a <span class="required-star">*</span> are required.</p>
+	<form name="VacancyApplicationForm" class="stacked-form" onsubmit="return ValidateVacancyForm()" novalidate>
+		<form id="applicationForm" class="stacked-form" action="thankyou.html">
+			<label for="position">Applying For:</label>
+			<select id="position" required>
+				<option value="">Select a role...</option>
+				<option value="Software Engineer">Software Engineer</option>
+				<option value="Designer Producer">Designer Producer</option>
+				<option value="Security Team">Security Team</option>
+				<option value="DevOps / Cloud Engineer">DevOps / Cloud Engineer</option>
+				<option value="UI/UX Designer">UI/UX Designer</option>
+				<option value="Software Tester">Software Tester</option>
+				<option value="Product Worker">Product Worker</option>
+				<option value="Business / System Analyst">Business / System Analyst</option>
+				<option value="Cybersecurity / Information Security Analyst">Cybersecurity / Information Security Analyst</option>
+				<option value="IT Supportist">IT Supportist</option>
+				<option value="Sales Specialist">Sales Specialist</option>
+				<option value="Marketing Team">Marketing Team</option>
+				<option value="Financing Department Team">Financing Department Team</option>
+			</select>
+
+			<label for="fname">First Name <span class="required-star">*</span></label>
+			<input type="text" id="fname" name="fname" placeholder="Enter your first name">
+			<span id="fNameError" class="error-msg"></span>
+			<label for="sname">Last Name <span class="required-star">*</span></label>
+			<input type="text" id="sname" name="sname" placeholder="Enter your last name">
+			<span id="sNameError" class="error-msg"></span>
+			<label>Are you a UK resident? <span class="required-star">*</span></label>
+			<div class="radio-group">
+				<label for="ukResidentYes">
+					<input type="radio" id="ukResidentYes" name="ukResident" value="Yes"> Yes
+				</label>
+				<label for="ukResidentNo">
+					<input type="radio" id="ukResidentNo" name="ukResident" value="No"> No
+				</label>
+			</div>
+			<span id="ukResidentError" class="error-msg"></span>
+			<label for="telNo">Telephone <span class="required-star">*</span></label>
+			<input type="tel" id="telNo" name="telNo" placeholder="e.g. 07123456789" maxlength="11">
+			<span id="telNoError" class="error-msg"></span>
+			<button type="submit" class="btn-submit-full">Apply Now</button>
+		</form>
+</div>
